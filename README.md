@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-Hello, I am Essie. I am a software developer. Currently, I am based in Phoenix, AZ. As of right now, I am a student. You can see my work here on Github.
+I am a Software Developer, currently based in Phoenix, Arizona. My toolset includes Supabase, C#, HTML/CSS/JS, GitHub, and Python. I am the coding club president at my school; in this role, I make the curriculum, teach the students, and give lectures. I mainly focus on game development. Right now, I am working on Natsuki After Story and Nova Matter 19. I am focused on learning more, like becoming better at backend development. In the current state, I am studying for my GitHub Foundations exam. I plan to go to Phoenix College for Computer Science and transfer to a Univ. In the future, I hope to be in software development, working with others, and making plans. My work is on GitHub or Itch.io. Thank you!
 
 - &nbsp;I'm currently working on **Natsuki After Story**  
 - &nbsp;I'm currently learning **Python**  
